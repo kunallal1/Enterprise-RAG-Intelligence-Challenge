@@ -1,0 +1,27 @@
+{
+  "HR_MANAGER": [
+    "Enterprise Human Resources Policy Handbook 2025.pdf",
+    "employees.csv"
+  ],
+
+  "FINANCE_MANAGER": [
+    "finance.csv",
+    "enterprise.db"
+  ],
+
+  "IT_ADMIN": [
+    "audit_logs.json",
+    "server_metrics.csv",
+    "Enterprise Infrastructure Modernization Program.pdf"
+  ],
+
+  "SECURITY_MANAGER": [
+    "audit_logs.json",
+    "security_logs.json",
+    "server_metrics.csv"
+  ],
+
+  "COMPLIANCE_MANAGER": [
+    "Enterprise Compliance and Regulatory Assessment Report 2025.pdf"
+  ]
+}

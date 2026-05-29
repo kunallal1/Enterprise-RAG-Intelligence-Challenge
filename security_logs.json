@@ -1,0 +1,272 @@
+[
+  {
+    "incident_id": 1,
+    "severity": "LOW",
+    "category": "Failed Login",
+    "system": "Employee Portal",
+    "description": "Single failed login attempt detected.",
+    "status": "Resolved",
+    "timestamp": "2025-01-01T08:15:00"
+  },
+  {
+    "incident_id": 2,
+    "severity": "MEDIUM",
+    "category": "Multiple Failed Logins",
+    "system": "Finance Dashboard",
+    "description": "Five consecutive failed login attempts from one user.",
+    "status": "Investigating",
+    "timestamp": "2025-01-02T09:30:00"
+  },
+  {
+    "incident_id": 3,
+    "severity": "HIGH",
+    "category": "Unauthorized Access",
+    "system": "HR Records",
+    "description": "Attempt to access restricted employee salary documents.",
+    "status": "Resolved",
+    "timestamp": "2025-01-03T11:20:00"
+  },
+  {
+    "incident_id": 4,
+    "severity": "CRITICAL",
+    "category": "Data Exfiltration",
+    "system": "Customer Database",
+    "description": "Large volume data download detected outside business hours.",
+    "status": "Open",
+    "timestamp": "2025-01-04T02:15:00"
+  },
+  {
+    "incident_id": 5,
+    "severity": "LOW",
+    "category": "Password Reset",
+    "system": "Email Server",
+    "description": "User initiated password reset.",
+    "status": "Resolved",
+    "timestamp": "2025-01-05T13:00:00"
+  },
+  {
+    "incident_id": 6,
+    "severity": "MEDIUM",
+    "category": "Suspicious IP",
+    "system": "VPN Gateway",
+    "description": "Login detected from unusual geographic location.",
+    "status": "Investigating",
+    "timestamp": "2025-01-06T07:45:00"
+  },
+  {
+    "incident_id": 7,
+    "severity": "HIGH",
+    "category": "Privilege Escalation",
+    "system": "Identity Management",
+    "description": "User attempted unauthorized role modification.",
+    "status": "Resolved",
+    "timestamp": "2025-01-07T10:10:00"
+  },
+  {
+    "incident_id": 8,
+    "severity": "LOW",
+    "category": "Antivirus Alert",
+    "system": "Workstation-101",
+    "description": "Potentially unwanted application detected.",
+    "status": "Resolved",
+    "timestamp": "2025-01-08T14:25:00"
+  },
+  {
+    "incident_id": 9,
+    "severity": "CRITICAL",
+    "category": "Ransomware Detection",
+    "system": "File Server",
+    "description": "Known ransomware signature detected.",
+    "status": "Open",
+    "timestamp": "2025-01-09T01:40:00"
+  },
+  {
+    "incident_id": 10,
+    "severity": "MEDIUM",
+    "category": "Unusual Network Traffic",
+    "system": "Core Network",
+    "description": "Outbound traffic spike detected.",
+    "status": "Investigating",
+    "timestamp": "2025-01-10T16:10:00"
+  },
+  {
+    "incident_id": 11,
+    "severity": "LOW",
+    "category": "Failed Login",
+    "system": "Employee Portal",
+    "description": "Single failed login attempt.",
+    "status": "Resolved",
+    "timestamp": "2025-01-11T09:15:00"
+  },
+  {
+    "incident_id": 12,
+    "severity": "HIGH",
+    "category": "Unauthorized File Access",
+    "system": "Document Repository",
+    "description": "Restricted document access attempt detected.",
+    "status": "Resolved",
+    "timestamp": "2025-01-12T12:00:00"
+  },
+  {
+    "incident_id": 13,
+    "severity": "MEDIUM",
+    "category": "Suspicious Login",
+    "system": "CRM System",
+    "description": "Login from TOR exit node.",
+    "status": "Investigating",
+    "timestamp": "2025-01-13T18:20:00"
+  },
+  {
+    "incident_id": 14,
+    "severity": "LOW",
+    "category": "Password Policy Violation",
+    "system": "Identity Management",
+    "description": "Weak password detected.",
+    "status": "Resolved",
+    "timestamp": "2025-01-14T08:50:00"
+  },
+  {
+    "incident_id": 15,
+    "severity": "CRITICAL",
+    "category": "Database Breach Attempt",
+    "system": "Finance Database",
+    "description": "SQL injection attack detected.",
+    "status": "Open",
+    "timestamp": "2025-01-15T03:10:00"
+  },
+  {
+    "incident_id": 16,
+    "severity": "HIGH",
+    "category": "Malware Detection",
+    "system": "Workstation-203",
+    "description": "Malicious executable blocked.",
+    "status": "Resolved",
+    "timestamp": "2025-01-16T11:25:00"
+  },
+  {
+    "incident_id": 17,
+    "severity": "LOW",
+    "category": "Email Spam",
+    "system": "Mail Gateway",
+    "description": "Spam email quarantined.",
+    "status": "Resolved",
+    "timestamp": "2025-01-17T09:40:00"
+  },
+  {
+    "incident_id": 18,
+    "severity": "MEDIUM",
+    "category": "Account Lockout",
+    "system": "Employee Portal",
+    "description": "Multiple failed logins caused lockout.",
+    "status": "Resolved",
+    "timestamp": "2025-01-18T13:55:00"
+  },
+  {
+    "incident_id": 19,
+    "severity": "HIGH",
+    "category": "Insider Threat",
+    "system": "HR Database",
+    "description": "Sensitive records accessed without justification.",
+    "status": "Investigating",
+    "timestamp": "2025-01-19T15:30:00"
+  },
+  {
+    "incident_id": 20,
+    "severity": "CRITICAL",
+    "category": "DDoS Attack",
+    "system": "Public Website",
+    "description": "Traffic flood caused service disruption.",
+    "status": "Open",
+    "timestamp": "2025-01-20T05:15:00"
+  },
+  {
+    "incident_id": 21,
+    "severity": "LOW",
+    "category": "USB Device Connected",
+    "system": "Workstation-117",
+    "description": "External storage detected.",
+    "status": "Resolved",
+    "timestamp": "2025-01-21T10:20:00"
+  },
+  {
+    "incident_id": 22,
+    "severity": "MEDIUM",
+    "category": "VPN Anomaly",
+    "system": "VPN Gateway",
+    "description": "Concurrent logins detected.",
+    "status": "Investigating",
+    "timestamp": "2025-01-22T07:45:00"
+  },
+  {
+    "incident_id": 23,
+    "severity": "HIGH",
+    "category": "Credential Stuffing",
+    "system": "Customer Portal",
+    "description": "Automated login attack detected.",
+    "status": "Open",
+    "timestamp": "2025-01-23T01:10:00"
+  },
+  {
+    "incident_id": 24,
+    "severity": "LOW",
+    "category": "Policy Violation",
+    "system": "File Server",
+    "description": "Unauthorized software installation.",
+    "status": "Resolved",
+    "timestamp": "2025-01-24T16:05:00"
+  },
+  {
+    "incident_id": 25,
+    "severity": "CRITICAL",
+    "category": "Data Leakage",
+    "system": "Cloud Storage",
+    "description": "Sensitive files exposed publicly.",
+    "status": "Open",
+    "timestamp": "2025-01-25T04:25:00"
+  },
+  {
+    "incident_id": 26,
+    "severity": "MEDIUM",
+    "category": "Suspicious Download",
+    "system": "Document Repository",
+    "description": "Bulk download activity detected.",
+    "status": "Investigating",
+    "timestamp": "2025-01-26T14:40:00"
+  },
+  {
+    "incident_id": 27,
+    "severity": "HIGH",
+    "category": "Unauthorized API Access",
+    "system": "Enterprise API",
+    "description": "Invalid token repeatedly used.",
+    "status": "Open",
+    "timestamp": "2025-01-27T08:35:00"
+  },
+  {
+    "incident_id": 28,
+    "severity": "LOW",
+    "category": "Login Alert",
+    "system": "CRM System",
+    "description": "Login outside standard hours.",
+    "status": "Resolved",
+    "timestamp": "2025-01-28T22:15:00"
+  },
+  {
+    "incident_id": 29,
+    "severity": "HIGH",
+    "category": "Sensitive Data Access",
+    "system": "Compliance Repository",
+    "description": "Attempted access to confidential compliance records.",
+    "status": "Investigating",
+    "timestamp": "2025-01-29T12:20:00"
+  },
+  {
+    "incident_id": 30,
+    "severity": "CRITICAL",
+    "category": "Zero-Day Exploit",
+    "system": "Application Server",
+    "description": "Unknown exploit pattern detected.",
+    "status": "Open",
+    "timestamp": "2025-01-30T00:45:00"
+  }
+]
