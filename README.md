@@ -1,4 +1,4 @@
-# Enterprise RAG Intelligence Challenge
+#  Access-Controlled RAG Assistant
 
 ## Secure Multi-Source Enterprise Knowledge Assistant with RBAC
 
